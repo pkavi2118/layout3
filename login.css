@@ -1,0 +1,122 @@
+body {
+    background-color: #fdf6ee;
+}
+
+.navbar {
+    background-color: #d78c4c;
+    padding: 10px 20px;
+}
+
+.navbar-brand {
+    font-family: "Brush Script MT", cursive;
+    font-size: 28px;
+    font-weight: bold;
+    color: #f7e82e !important;
+}
+
+.navbar-brand span {
+    display: block;
+    font-size: 16px;
+    font-family: 'Cursive', sans-serif;
+    color: #f7e82e;
+    margin-top: -5px;
+}
+
+.nav-link {
+    color: black !important;
+    font-weight: 600;
+    margin: 0 8px;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+.search-box {
+    background: #fff;
+    border-radius: 20px;
+    padding: 5px 15px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    margin-left: 5px;
+}
+
+.icon-btn {
+    font-size: 18px;
+    color: black;
+    margin: 0 8px;
+    cursor: pointer;
+}
+
+.login-btn {
+    background-color: #f7e82e;
+    border: none;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: bold;
+    color: black;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.login-btn:hover {
+    background-color: #ffeb3b;
+}
+
+.tab {
+    padding: 15px 30px;
+    border: 1px solid #f07e26;
+    cursor: pointer;
+    color: #f07e26;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+.login-tab.active-tab {
+    background-color: #f07e26;
+    color: white;
+    border: none;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.register-tab {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.custom-input {
+    border: 1px solid #cfa0a0;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    color: #555;
+}
+
+.login-btn {
+    background-color: #f7cf3c;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+}
+
+.text-orange {
+    color: #f07e26;
+    text-decoration: none;
+}
+
+.image-container {
+    background: linear-gradient(to bottom right, #f07e26, #e37d26);
+    display: inline-block;
+    padding: 10px;
+    transform: rotate(-10deg);
+    border-radius: 20px;
+}

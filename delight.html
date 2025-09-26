@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="delight.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                Cherii 🍒
+                <span>Bakery & cakes</span>
+            </a>
+
+            <!-- Toggler for mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarMenu">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="home.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT US</a></li>
+                    <li class="nav-item"><a class="nav-link" href="our.html">OUR PRODUCTS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT US</a></li>
+                </ul>
+
+                <!-- Right side (inside collapse for mobile stacking) -->
+                <div class="d-lg-flex align-items-center ms-lg-3 mt-3 mt-lg-0">
+                    <div class="search-box me-lg-3 mb-2 mb-lg-0">
+                        <i class="fa fa-search"></i>
+                        <input type="text" placeholder="SEARCH HERE">
+                    </div>
+                    <i class="fa-regular fa-heart icon-btn"></i>
+                    <i class="fa-regular fa-bell icon-btn"></i>
+                    <i class="fa-solid fa-bag-shopping icon-btn"></i>
+                    <a href="login.html"><button class="login-btn ms-lg-3 mt-2 mt-lg-0">LOGIN</button></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="container py-5">
+        <div class="row g-4 align-items-center">
+
+            <!-- Image -->
+            <div class="col-md-6 text-center">
+                <img src="delight.jpeg" alt="Choco Delight Cake" class="img-fluid product-img shadow" width="600">
+            </div>
+
+            <!-- Product Info -->
+            <div class="col-md-6">
+                <div class="product-card">
+                    <h6 class="text-muted">Cherii bakery</h6>
+                    <h2 class="product-title">CHOCO DELIGHT CAKE</h2>
+                    <p class="fw-semibold">
+                        <b>This delectable treat is a heavenly combination of rich, velvety chocolate
+                            and a melt-in-your-mouth texture. Whether you’re a chocolate lover or
+                            looking to satisfy your sweet tooth, Choco Delight Cake is the perfect choice.</b>
+                    </p>
+                    <p class="price">₹ 400</p>
+                    <p class="text-muted">INCL. OF ALL TAXS</p>
+
+                    <!-- Weight -->
+                    <div class="mb-3">
+                        <h6><b>WEIGHT:</b></h6>
+                        <div class="weight-btns">
+                            <b><button class="btn active">500 G</button>
+                                <button class="btn">1 KG</button>
+                                <button class="btn">2 KG</button>
+                                <button class="btn">3 KG</button>
+                                <button class="btn">4 KG</button>
+                                <button class="btn">5 KG</button></b>
+                        </div>
+                    </div>
+
+                    <!-- Quantity -->
+                    <div class="mb-3">
+                        <h6>QUANTITY:</h6>
+                        <div class="quantity-box">
+                            <button class="btn btn-outline-dark">-</button>
+                            <input type="text" value="01" class="form-control text-center" style="width: 60px;">
+                            <button class="btn btn-outline-dark">+</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container py-4">
+        <div class="row g-4">
+
+            <!-- Left side -->
+            <div class="col-md-6">
+                <h6>ENTER YOUR PINCODE*</h6>
+                <input type="text" class="pincode-input" placeholder="Enter Pincode">
+
+                <div class="d-flex align-items-center mb-3">
+                    <span class="info-icon">🔒</span>
+                    <span><b>100% secure payment</b></span>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <span class="info-icon">⏰</span>
+                    <span><b>24 hour preparation time</b></span>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <span class="info-icon">🌱</span>
+                    <span><b>100% vegetarian</b></span>
+                </div>
+
+                <p class="note">** Note that all orders will be dispatched after 24 hours **</p>
+            </div>
+
+            <!-- Right side -->
+            <div class="col-md-6">
+                <button class="btn btn-yellow">ADD TO CART</button>
+                <button class="btn btn-yellow">BUY NOW</button>
+
+                <div class="details-card">
+                    <h6>Nutrition:</h6>
+                    <p class="mb-0">
+                        Serving Size (100g) (Amount per serving Calories 323 Kcal, Fat 11g,
+                        Saturated Fat 7g,
+                        Trans Fat 0g, Cholesterol 11mg, Sodium 278mg, Carbohydrate 51g, Sugar 26g,
+                        Protein 5g)
+                        “An average active adult requires 2,000 kcal energy per day, however,
+                        calorie need may vary”
+                    </p>
+                </div>
+
+                <div class="details-card">
+                    <h6>Ingredients:</h6>
+                    <p class="mb-0">Chocolate Sponge, Sugar Syrup, Chocolate Cream, Chocolate
+                        Truffle</p>
+                </div>
+
+                <div class="details-card">
+                    <h6>Allergies:</h6>
+                    <p class="mb-0">
+                        Allergy Advice: Contains: Milk. Made in factory that also handles: Celery,
+                        Mustard, Sesame,
+                        Peanuts, Tree Nuts, Soya, Milk and Milk Products
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container py-5">
+        <h4 class="section-title">YOU MAY ALSO LIKE</h4>
+        <div class="row g-4">
+
+            <!-- Black Forest Cake -->
+            <div class="col-md-4">
+                <div class="cake-card position-relative">
+                    <img src="black.jpeg" class="cake-img" alt="Black Forest Cake">
+                    <span class="heart-icon">♡</span>
+                    <div class="cake-body" style="background-color:#f6d365;">
+                        <h5 class="cake-title">BLACK FOREST CAKE</h5>
+                        <p class="cake-price">FROM: ₹600 <small>PER KG</small></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kit Kat Cake -->
+            <div class="col-md-4">
+                <div class="cake-card position-relative">
+                    <img src="kit kat.jpeg" class="cake-img" alt="Kit Kat Cake">
+                    <span class="heart-icon">♡</span>
+                    <div class="cake-body" style="background-color:#f6d365;">
+                        <h5 class="cake-title">KIT KAT CAKE</h5>
+                        <p class="cake-price">FROM: ₹850</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tiramisu Cake -->
+            <div class="col-md-4">
+                <div class="cake-card position-relative">
+                    <img src="tiramisu.jpeg" class="cake-img" alt="Tiramisu Cake">
+                    <span class="heart-icon">♡</span>
+                    <div class="cake-body" style="background-color:#f6d365;">
+                        <h5 class="cake-title">TIRAMISU CAKE</h5>
+                        <p class="cake-price">FROM: ₹1250 <small>PER KG</small></p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+
+                <!-- Logo Section -->
+                <div class="col-md-3 col-sm-6 mb-4 footer-logo">
+                    <h2>Cherii</h2>
+                    <span>Bakery & cakes</span>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h5><b>Quick Links</h5></b>
+                    <b><a href="#">Track Your Order</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Refund & Cancellation Policy</a>
+                        <a href="#">Terms & Conditions</a>
+                        <a href="#">Contact</a></b>
+                </div>
+
+                <!-- Shop -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h5><b>Shop</h5></b>
+                    <b><a href="#">Cookies</a>
+                        <a href="#">Muesli</a>
+                        <a href="#">Granola Bars</a>
+                        <a href="#">Seed Mixes</a>
+                        <a href="#">Gift Boxes</a>
+                        <a href="#">Super Savers</a></b>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h5><b>Contact</h5></b>
+                    <b>
+                        <p><i class="fas fa-map-marker-alt"></i> No.45, Anna Salai, T. Nagar,<br> Chennai - 600 017</p>
+                        <p><i class="fas fa-envelope"></i> info@cherii.com</p>
+                        <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                    </b>
+
+                    <h5>Follow us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
